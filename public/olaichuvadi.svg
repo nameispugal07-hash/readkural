@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 52" width="52" height="43" fill="none" stroke="#AA6A21" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<title>Olaichuvadi · ஓலைச்சுவடி</title>
+<g transform="rotate(-7 32 30)">
+<path d="M3 26v12q0 2 2 2h53q2 0 2-2V26" fill="#AA6A21" fill-opacity=".16"/>
+<path d="M3 35h57M3 30h57"/>
+<rect x="3" y="14" width="57" height="16" rx="3" fill="#AA6A21" fill-opacity=".09"/>
+<path d="M7 19h4m-4 5h4m11-5h13m-13 5h10m20-5h4m-4 5h4" stroke-width="1.8"/>
+<path d="M16 22v18m31-18v18" stroke-width="3.4"/>
+<g fill="#AA6A21"><circle cx="16" cy="22" r="2.1"/><circle cx="47" cy="22" r="2.1"/></g>
+<path d="M16 40q-6 2-5 6 4 1 5-6 1 6 6 6 1-4-6-6Z" stroke-width="1.8"/>
+</g>
+<path d="M35 25 40 17 55 2q2-2 4 0t0 4L43 21Z" fill="#AA6A21" stroke="none"/>
+</svg>
