@@ -17,7 +17,7 @@ h2{font-size:24px;line-height:1.25;font-weight:500}h3{font-size:20px}small,.mute
 @media(max-width:440px){.center{flex-wrap:wrap}.voice{font-size:13px;padding:7px 4px}.tag{overflow-wrap:anywhere}}
 nav{position:relative}
 nav button{transition:color .2s,background .2s}
-#navMarker{position:absolute;bottom:0;left:0;height:3px;background:var(--wine);border-radius:3px 3px 0 0;pointer-events:none}
+#navMarker{position:absolute;z-index:1;bottom:0;left:0;height:3px;background:var(--wine);border-radius:3px 3px 0 0;pointer-events:none}
 #shelf input{margin-top:18px}
 #shelf .results{max-height:55vh;overscroll-behavior:contain}
 #shelf .item span{overflow-wrap:anywhere}
