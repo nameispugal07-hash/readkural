@@ -53,6 +53,9 @@ ${l==='ta'?'':`<div class="row"><span class="tag">${langs[l]} translation</span>
 <div id="explain"></div><div class="row bottom"><button class="line" onclick="go(n-1)" ${n===1?'disabled':''}>Previous</button><button class="${done?'line':'primary'}" onclick="mark()">${ic('check',16)}${done?'Read today · Undo':'Mark as read'}</button><button class="line" onclick="go(n+1)" ${n===1330?'disabled':''}>Next</button></div>`;
 stats();meaning();if(section===2)bookmarks()
 }
+lang.addEventListener('pointerdown',()=>{lang.style.outline='none'});
+lang.addEventListener('keydown',()=>{lang.style.removeProperty('outline')});
+lang.addEventListener('blur',()=>{lang.style.removeProperty('outline')});
 lang.onchange=()=>{s.l=l=lang.value;save();paint()};
 // Only voices advertised by this device and browser are eligible.
 const speech=window.speechSynthesis;
