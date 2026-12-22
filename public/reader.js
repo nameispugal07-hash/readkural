@@ -40,7 +40,7 @@ $('stats').innerHTML=`<div class="row"><h2>My journey</h2><span class="pill">${i
 <div class="row"><strong>Daily goal</strong><small>${read} / ${s.goal} Kurals</small></div>
 <div class="week">${Array.from({length:7},(_,i)=>{let off=i-(new Date().getDay()+6)%7,day=date(off),done=s.days[day]?.length;return `<span title="${day} · ${done||0} read">${'MTWTFSS'[i]}<b class="${off===0?'today ':''}${done?'done':''}">${done?ic('check',15):Number(day.slice(-2))}</b></span>`}).join('')}</div>
 <button class="line full" onclick="journey()">View progress</button>`;
-$('daily').innerHTML=`<div class="row"><span class="tag">${ic('sun')} Kural of the day</span><small>#${d}</small></div><p class="mini" lang="ta">${esc(verses[d-1].ta)}</p><p class="dailyText" dir="auto" lang="${l}">${esc(l==="ta"?verses[d-1].urai:verses[d-1][l])}</p><button class="play" onclick="go(${d})">${ic('book')} Read today’s Kural</button>`
+$('daily').innerHTML=`<div class="row"><span class="tag">${ic('sun')} Kural of the day</span><small>#${d}</small></div><p class="mini" lang="ta">${esc(verses[d-1].ta)}</p><button class="play" onclick="go(${d})">${ic('book')} Read today’s Kural</button>`
 }
 function audio(k){return `<button disabled class="play voice" id="a${k}" onclick="speak('${k}')">Listen</button>`}
 function paint(){
@@ -143,8 +143,6 @@ function switchSection(next){
  if(previous===next)return;
  stop();
  section=next;
- document.querySelector('.banner').hidden=next!==0;
- window.scrollTo({top:0,behavior:'instant'});
  tabs.forEach((tab,i)=>{
   tab.classList.toggle('active',i===next);
   if(i===next)tab.setAttribute('aria-current','page');else tab.removeAttribute('aria-current')
